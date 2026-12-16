@@ -1,0 +1,6 @@
+repository = "https://github.com/itzmeadhil/openidea-merge-conflicts"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.1.0/itzmeadhil.merge-conflicts-0.1.0.oiplugin"
+sha256 = "f84efbdee2dd8c60a337621e24fc0ac7edc14a1b6116d6548d9198a999631318"
