@@ -39,3 +39,8 @@ sha256 = "48f6ab941b57cfb658e2ba54207deb97bcf7ad89b816be773f4d3f4256bdc689"
 version = "0.5.1"
 package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.5.1/itzmeadhil.merge-conflicts-0.5.1.oiplugin"
 sha256 = "93c662c8a0575ee67271e4f529c7cdf40a126e9b03aeda6adc5755af443a133c"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/itzmeadhil/openidea-merge-conflicts/releases/download/v0.6.0/itzmeadhil.merge-conflicts-0.6.0.oiplugin"
+sha256 = "30975d8b9cf309ce80b1f66825bb9de90d1887f54236111aa44719d20b2f299f"
